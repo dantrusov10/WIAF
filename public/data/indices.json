@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T16:03:34+00:00",
+  "updated_at": "2026-11-28T22:45:08+00:00",
   "cache_used": false,
   "items": [
     {
@@ -41,7 +41,7 @@
       "id": "idx_fbx",
       "source": "Freightos",
       "index_name": "FBX",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "value": 2011.0,
       "unit": "index_points",
       "change_abs": 0.0,

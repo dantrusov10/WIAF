@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28T16:03:34+00:00",
+  "updated_at": "2026-11-28T22:45:08+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2025-11-28T16:03:34+00:00",
+  "cutoff_date": "2025-11-28T22:45:08+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -2753,6 +2753,31 @@
       "status": "published",
       "static_url": "news/delo-dalnevostochnyy-terminal-global-ports-rasshiryae-6d9a3e.html",
       "canonical_url": "https://wiaf.ru/news/delo-dalnevostochnyy-terminal-global-ports-rasshiryae-6d9a3e.html"
+    },
+    {
+      "id": "news_9f95ce72648f",
+      "slug": "seanews-delmar-logistika-pozdravlyaet-yuridicheskuyu-fir-9f95ce",
+      "source": "SeaNews",
+      "source_id": "seanews",
+      "source_group": "ports_media",
+      "lang": "ru",
+      "priority": 90,
+      "date": "2026-11-28T17:30:42+00:00",
+      "published_at": "2026-11-28T17:30:42+00:00",
+      "title": "«ДэлМар Логистика» поздравляет юридическую фирму «Ремеди» с 30-летием",
+      "snippet": "«ДэлМар Логистика» поздравляет юридическую фирму «Ремеди» с 30-летием.",
+      "content_preview": "«ДэлМар Логистика» поздравляет юридическую фирму «Ремеди» с 30-летием",
+      "link": "https://seanews.ru/2026/11/28/ru-djelmar-logistika-pozdravljaet-juridicheskuju-firmu-remedi-s-30-letiem/",
+      "image_url": "https://seanews.ru/wp-content/uploads/2026/11/delmar-remedy.jpg",
+      "category": "sea",
+      "category_ru": "морская логистика",
+      "transport_type": "смешанная",
+      "region": "RU",
+      "freshness": "fresh",
+      "hash": "9f95ce72648fd557b208ec719ada6785",
+      "status": "published",
+      "static_url": "news/seanews-delmar-logistika-pozdravlyaet-yuridicheskuyu-fir-9f95ce.html",
+      "canonical_url": "https://wiaf.ru/news/seanews-delmar-logistika-pozdravlyaet-yuridicheskuyu-fir-9f95ce.html"
     },
     {
       "id": "news_f53c6b018fcf",
@@ -7478,31 +7503,6 @@
       "status": "published",
       "static_url": "news/logirus-qr-kod-vmesto-platezhki-pek-protestiroval-tretyu-05b292.html",
       "canonical_url": "https://wiaf.ru/news/logirus-qr-kod-vmesto-platezhki-pek-protestiroval-tretyu-05b292.html"
-    },
-    {
-      "id": "news_fa4cc84b1ea4",
-      "slug": "logirus-mertvyy-sezon-v-kazahstane-pustuet-kazhdyy-devya-fa4cc8",
-      "source": "Logirus",
-      "source_id": "logirus",
-      "source_group": "industry_media",
-      "lang": "ru",
-      "priority": 100,
-      "date": "2026-11-12T00:00:00+00:00",
-      "published_at": "2026-11-12T00:00:00+00:00",
-      "title": "«Мертвый сезон»: в Казахстане пустует каждый девятый метр",
-      "snippet": "Вакантность взлетела до 11,1%, ставки поползли вниз, а девелоперы заморозили стройки до лучших времен",
-      "content_preview": "«Мертвый сезон»: в Казахстане пустует каждый девятый метр",
-      "link": "https://logirus.ru/news/warehouses/mertvyy_sezon_v_kazakhstane_pustuet_kazhdyy_devyatyy_metr.html",
-      "image_url": "",
-      "category": "rates",
-      "category_ru": "ставки",
-      "transport_type": "морская",
-      "region": "RU",
-      "freshness": "fresh",
-      "hash": "fa4cc84b1ea41f42443ec07c53052e6f",
-      "status": "published",
-      "static_url": "news/logirus-mertvyy-sezon-v-kazahstane-pustuet-kazhdyy-devya-fa4cc8.html",
-      "canonical_url": "https://wiaf.ru/news/logirus-mertvyy-sezon-v-kazahstane-pustuet-kazhdyy-devya-fa4cc8.html"
     }
   ]
 }
