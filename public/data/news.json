@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-29T03:36:48+00:00",
+  "updated_at": "2026-11-29T13:04:40+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2025-11-29T03:36:48+00:00",
+  "cutoff_date": "2025-11-29T13:04:40+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -2823,7 +2823,7 @@
       "category_ru": "железная дорога",
       "transport_type": "смешанная",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "214b03800ad8a17bb151f0a8aa6ece79",
       "status": "published",
       "static_url": "news/rzd_partner-2027-214b03.html",
@@ -2873,7 +2873,7 @@
       "category_ru": "железная дорога",
       "transport_type": "смешанная",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "d2dd7d1dccccef02b1b4867749b4ed11",
       "status": "published",
       "static_url": "news/rzd_partner-news-d2dd7d.html",
