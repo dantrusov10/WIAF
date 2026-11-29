@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-29T13:04:40+00:00",
+  "updated_at": "2026-11-29T21:39:56+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2025-11-29T13:04:40+00:00",
+  "cutoff_date": "2025-11-29T21:39:56+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -2753,6 +2753,31 @@
       "status": "published",
       "static_url": "news/delo-dalnevostochnyy-terminal-global-ports-rasshiryae-6d9a3e.html",
       "canonical_url": "https://wiaf.ru/news/delo-dalnevostochnyy-terminal-global-ports-rasshiryae-6d9a3e.html"
+    },
+    {
+      "id": "news_7e0341e68d41",
+      "slug": "logirus-yandeks-vypuskaet-gumanoidov-na-poslednyuyu-mily-7e0341",
+      "source": "Logirus",
+      "source_id": "logirus",
+      "source_group": "industry_media",
+      "lang": "ru",
+      "priority": 100,
+      "date": "2026-11-29T00:00:00+00:00",
+      "published_at": "2026-11-29T00:00:00+00:00",
+      "title": "«Яндекс» выпускает гуманоидов на «последнюю милю»",
+      "snippet": "ИТ-гигант до конца года начнет тестировать доставку заказов человекоподобными роботами в четырех локациях и объединит их с роверами",
+      "content_preview": "«Яндекс» выпускает гуманоидов на «последнюю милю»",
+      "link": "https://logirus.ru/news/e-commerce/yandeks_vypuskaet_gumanoidov_na_poslednyuyu_milyu.html",
+      "image_url": "",
+      "category": "rates",
+      "category_ru": "ставки",
+      "transport_type": "смешанная",
+      "region": "RU",
+      "freshness": "fresh",
+      "hash": "7e0341e68d4193d5559ba3937e720017",
+      "status": "published",
+      "static_url": "news/logirus-yandeks-vypuskaet-gumanoidov-na-poslednyuyu-mily-7e0341.html",
+      "canonical_url": "https://wiaf.ru/news/logirus-yandeks-vypuskaet-gumanoidov-na-poslednyuyu-mily-7e0341.html"
     },
     {
       "id": "news_9f95ce72648f",
@@ -7478,31 +7503,6 @@
       "status": "published",
       "static_url": "news/logirus-reyn-uhodit-v-pesok-msc-vvodit-suhoputnye-nadbav-57f562.html",
       "canonical_url": "https://wiaf.ru/news/logirus-reyn-uhodit-v-pesok-msc-vvodit-suhoputnye-nadbav-57f562.html"
-    },
-    {
-      "id": "news_05b29270c6ea",
-      "slug": "logirus-qr-kod-vmesto-platezhki-pek-protestiroval-tretyu-05b292",
-      "source": "Logirus",
-      "source_id": "logirus",
-      "source_group": "industry_media",
-      "lang": "ru",
-      "priority": 100,
-      "date": "2026-11-12T00:00:00+00:00",
-      "published_at": "2026-11-12T00:00:00+00:00",
-      "title": "QR-код вместо платежки: ПЭК протестировал «третью форму валюты»",
-      "snippet": "Первый в отрасли расчет цифровым рублем прошел на складе в Москве",
-      "content_preview": "QR-код вместо платежки: ПЭК протестировал «третью форму валюты»",
-      "link": "https://logirus.ru/news/transport/qr-kod_vmesto_platezhki_pek_protestiroval_tretyu_formu_valyuty.html",
-      "image_url": "",
-      "category": "news",
-      "category_ru": "новости",
-      "transport_type": "смешанная",
-      "region": "RU",
-      "freshness": "fresh",
-      "hash": "05b29270c6ea01df6f096e7568d28e1a",
-      "status": "published",
-      "static_url": "news/logirus-qr-kod-vmesto-platezhki-pek-protestiroval-tretyu-05b292.html",
-      "canonical_url": "https://wiaf.ru/news/logirus-qr-kod-vmesto-platezhki-pek-protestiroval-tretyu-05b292.html"
     }
   ]
 }
