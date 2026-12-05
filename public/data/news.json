@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T21:55:09+00:00",
+  "updated_at": "2026-12-05T03:29:20+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2025-12-04T21:55:09+00:00",
+  "cutoff_date": "2025-12-05T03:29:20+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -2723,7 +2723,7 @@
       "category_ru": "новости",
       "transport_type": "смешанная",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "430601356c2ee80999988d13d7e9a645",
       "status": "published",
       "static_url": "news/logirus-soobschenie-o-bankrotstve-ischezlo-no-isk-na-11--430601.html",
