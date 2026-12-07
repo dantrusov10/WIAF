@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06T21:15:31+00:00",
+  "updated_at": "2026-12-07T03:08:22+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2025-12-06T21:15:31+00:00",
+  "cutoff_date": "2025-12-07T03:08:22+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -3123,7 +3123,7 @@
       "category_ru": "новости",
       "transport_type": "смешанная",
       "region": "RU",
-      "freshness": "recent",
+      "freshness": "archive",
       "hash": "143c7e379c4c573173e124e9e4773241",
       "status": "published",
       "static_url": "news/logirus-novaya-volna-podklyucheniy-k-epd-ozhidaetsya-v-i-143c7e.html",
@@ -3298,7 +3298,7 @@
       "category_ru": "морская логистика",
       "transport_type": "морская",
       "region": "RU",
-      "freshness": "recent",
+      "freshness": "archive",
       "hash": "a8b67aba2d73f6eca70e753d2152f415",
       "status": "published",
       "static_url": "news/delo-konteynernyy-rynok-rf-za-10-mesyatsev-2026-goda--a8b67a.html",
