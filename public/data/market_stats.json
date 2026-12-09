@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T02:23:02+00:00",
+  "updated_at": "2026-12-09T16:07:56+00:00",
   "items": [
     {
       "date": "2026-12-09",
@@ -11,10 +11,10 @@
       "avg_responses": 4.3,
       "avg_internal_rate": 1980.0,
       "calculated_market_index": 89.0,
-      "usd_rub": 83.7995,
-      "cny_rub": 12.4939,
-      "eur_rub": 91.0482,
-      "updated_at": "2026-12-09T02:23:02+00:00"
+      "usd_rub": 82.7961,
+      "cny_rub": 12.3507,
+      "eur_rub": 89.8007,
+      "updated_at": "2026-12-09T16:07:56+00:00"
     }
   ],
   "auctions": [
