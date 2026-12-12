@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-11T14:11:39+00:00",
+  "updated_at": "2026-12-12T07:29:10+00:00",
   "items": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "active_auctions": 43,
       "new_auctions_day": 9,
       "new_auctions_week": 34,
@@ -11,10 +11,10 @@
       "avg_responses": 4.3,
       "avg_internal_rate": 1980.0,
       "calculated_market_index": 89.0,
-      "usd_rub": 82.7717,
-      "cny_rub": 12.3324,
-      "eur_rub": 90.0556,
-      "updated_at": "2026-12-11T14:11:39+00:00"
+      "usd_rub": 82.7937,
+      "cny_rub": 12.3578,
+      "eur_rub": 89.8726,
+      "updated_at": "2026-12-12T07:29:10+00:00"
     }
   ],
   "auctions": [
