@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:38:20+00:00",
+  "updated_at": "2026-12-17T23:27:51+00:00",
   "cache_used": false,
   "items": [
     {
@@ -29,11 +29,11 @@
       "id": "idx_wci",
       "source": "Drewry",
       "index_name": "WCI",
-      "date": "2026-11-26",
-      "value": 126.0,
+      "date": "2026-12-17",
+      "value": 2026.0,
       "unit": "usd_per_40ft",
-      "change_abs": 0.0,
-      "change_pct": 0.0,
+      "change_abs": 1900.0,
+      "change_pct": 1507.94,
       "status": "published",
       "source_url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry"
     },
