@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:45:09+00:00",
+  "updated_at": "2026-12-18T21:01:16+00:00",
   "cache_used": false,
   "items": [
     {
@@ -8,8 +8,8 @@
       "base": "RUB",
       "value": 83.4458,
       "date": "2026-12-19",
-      "change_abs": 0.1606,
-      "change_pct": 0.193,
+      "change_abs": 0.0,
+      "change_pct": 0.0,
       "source": "Central Bank of Russia",
       "source_url": "https://www.cbr.ru/scripts/XML_daily.asp",
       "status": "published"
@@ -20,8 +20,8 @@
       "base": "RUB",
       "value": 89.3788,
       "date": "2026-12-19",
-      "change_abs": 0.2303,
-      "change_pct": 0.258,
+      "change_abs": 0.0,
+      "change_pct": 0.0,
       "source": "Central Bank of Russia",
       "source_url": "https://www.cbr.ru/scripts/XML_daily.asp",
       "status": "published"
@@ -32,8 +32,8 @@
       "base": "RUB",
       "value": 12.3702,
       "date": "2026-12-19",
-      "change_abs": -0.0267,
-      "change_pct": -0.215,
+      "change_abs": 0.0,
+      "change_pct": 0.0,
       "source": "Central Bank of Russia",
       "source_url": "https://www.cbr.ru/scripts/XML_daily.asp",
       "status": "published"
