@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T23:27:51+00:00",
+  "updated_at": "2026-12-18T04:33:42+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2025-12-17T23:27:51+00:00",
+  "cutoff_date": "2025-12-18T04:33:42+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -228,6 +228,31 @@
       "status": "published",
       "static_url": "news/delo-terminal-global-ports-poluchil-blagodarnost-prav-9b8f84.html",
       "canonical_url": "https://wiaf.ru/news/delo-terminal-global-ports-poluchil-blagodarnost-prav-9b8f84.html"
+    },
+    {
+      "id": "news_313caf365576",
+      "slug": "seanews-pravitelstvo-podderzhit-sudostroiteley-313caf",
+      "source": "SeaNews",
+      "source_id": "seanews",
+      "source_group": "ports_media",
+      "lang": "ru",
+      "priority": 90,
+      "date": "2026-12-18T03:44:18+00:00",
+      "published_at": "2026-12-18T03:44:18+00:00",
+      "title": "Правительство поддержит судостроителей",
+      "snippet": "Правительство приняло решение направить около 5 млрд рублей на завершение строительства шести рыбопромысловых судов.",
+      "content_preview": "Правительство поддержит судостроителей",
+      "link": "https://seanews.ru/2026/12/18/ru-pravitelstvo-podderzhit-sudostroitelej/",
+      "image_url": "https://seanews.ru/wp-content/uploads/2026/04/osk-trauler-kapitan-junak-11.webp",
+      "category": "sea",
+      "category_ru": "морская логистика",
+      "transport_type": "смешанная",
+      "region": "RU",
+      "freshness": "fresh",
+      "hash": "313caf3655769915625c243193246d9e",
+      "status": "published",
+      "static_url": "news/seanews-pravitelstvo-podderzhit-sudostroiteley-313caf.html",
+      "canonical_url": "https://wiaf.ru/news/seanews-pravitelstvo-podderzhit-sudostroiteley-313caf.html"
     },
     {
       "id": "news_f8c481170b7f",
@@ -1173,7 +1198,7 @@
       "category_ru": "порты",
       "transport_type": "морская",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "8eb53b5a8c33e29b1129ae7b052c6955",
       "status": "published",
       "static_url": "news/infranews-infranews-infranewsru-portal-o-logistike-i-trans-8eb53b.html",
@@ -7478,31 +7503,6 @@
       "status": "published",
       "static_url": "news/rzd_partner-news-8f8478.html",
       "canonical_url": "https://wiaf.ru/news/rzd_partner-news-8f8478.html"
-    },
-    {
-      "id": "news_25fa61917b49",
-      "slug": "rzd_partner-news-25fa61",
-      "source": "РЖД-Партнер",
-      "source_id": "rzd_partner",
-      "source_group": "rail_media",
-      "lang": "ru",
-      "priority": 88,
-      "date": "2026-11-19T14:49:51+00:00",
-      "published_at": "2026-11-19T14:49:51+00:00",
-      "title": "Ð Ð¾ÑÑÐ¸Ñ Ð³Ð¾ÑÐ¾Ð²Ð° ÑÐ°ÑÑÐ¸ÑÐ¸ÑÑ ÑÐ¾ÑÑÑÐ´Ð½Ð¸ÑÐµÑÑÐ²Ð¾ Ñ ÐÐ¸ÑÐ°ÐµÐ¼ Ð¿Ð¾ ÑÐ°Ð·Ð²Ð¸ÑÐ¸Ñ Ð¡ÐµÐ²ÐµÑÐ½Ð¾Ð³Ð¾ Ð¼Ð¾ÑÑÐºÐ¾Ð³Ð¾ Ð¿ÑÑÐ¸",
-      "snippet": "Ð Ð¾ÑÑÐ¸Ñ Ð·Ð°Ð¸Ð½ÑÐµÑÐµÑÐ¾Ð²Ð°Ð½Ð° Ð² ÑÐ°ÑÑÐ¸ÑÐµÐ½Ð¸Ð¸ Ð¿Ð°ÑÑÐ½ÐµÑÑÑÐ²Ð° Ñ ÐÐ¸ÑÐ°ÐµÐ¼ Ð² ÑÑÐµÑÐµ ÑÐ°Ð·Ð²Ð¸ÑÐ¸Ñ Ð¿ÐµÑÐµÐ²Ð¾Ð·Ð¾Ðº Ð¿Ð¾ Ð¡ÐµÐ²ÐµÑÐ½Ð¾Ð¼Ñ Ð¼Ð¾ÑÑÐºÐ¾Ð¼Ñ Ð¿ÑÑÐ¸ (Ð¡ÐÐ). ÐÐ± ÑÑÐ¾Ð¼ ÑÐ¾Ð¾Ð±ÑÐ¸Ð» Ð¿ÑÐµÐ·Ð¸Ð´ÐµÐ½Ñ Ð Ð¤ ÐÐ»Ð°Ð´Ð¸Ð¼Ð¸Ñ ÐÑÑÐ¸Ð½, Ð¾ÑÐ²ÐµÑÐ°Ñ Ð½Ð° Ð²Ð¾Ð¿ÑÐ¾ÑÑ Ð¶ÑÑÐ½Ð°Ð»Ð¸ÑÑÐ¾Ð².",
-      "content_preview": "Ð Ð¾ÑÑÐ¸Ñ Ð³Ð¾ÑÐ¾Ð²Ð° ÑÐ°ÑÑÐ¸ÑÐ¸ÑÑ ÑÐ¾ÑÑÑÐ´Ð½Ð¸ÑÐµÑÑÐ²Ð¾ Ñ ÐÐ¸ÑÐ°ÐµÐ¼ Ð¿Ð¾ ÑÐ°Ð·Ð²Ð¸ÑÐ¸Ñ Ð¡ÐµÐ²ÐµÑÐ½Ð¾Ð³Ð¾ Ð¼Ð¾ÑÑÐºÐ¾Ð³Ð¾ Ð¿ÑÑÐ¸",
-      "link": "https://www.rzd-partner.ru/wate-transport/news/rossiya-gotova-rasshirit-sotrudnichestvo-s-kitaem-po-razvitiyu-severnogo-morskogo-puti/",
-      "image_url": "",
-      "category": "rail",
-      "category_ru": "железная дорога",
-      "transport_type": "смешанная",
-      "region": "RU",
-      "freshness": "fresh",
-      "hash": "25fa61917b499d23ea42d9323c96dacf",
-      "status": "published",
-      "static_url": "news/rzd_partner-news-25fa61.html",
-      "canonical_url": "https://wiaf.ru/news/rzd_partner-news-25fa61.html"
     }
   ]
 }
