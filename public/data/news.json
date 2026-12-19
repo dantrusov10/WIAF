@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T21:01:16+00:00",
+  "updated_at": "2026-12-19T00:19:08+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2025-12-18T21:01:16+00:00",
+  "cutoff_date": "2025-12-19T00:19:08+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -1048,7 +1048,7 @@
       "category_ru": "новости",
       "transport_type": "смешанная",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "b00eca3f30428c2858976e0ea3e10a24",
       "status": "published",
       "static_url": "news/logirus-ekspert-konkurentsiya-so-storony-zarubezhnyh-mtk-b00eca.html",
@@ -1073,7 +1073,7 @@
       "category_ru": "новости",
       "transport_type": "смешанная",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "17fd6c8b1b834c5bbaa03ee221fab3de",
       "status": "published",
       "static_url": "news/logirus-sellery-golosuyut-nogami-minus-tret-yurlits-v-in-17fd6c.html",
