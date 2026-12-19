@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T11:54:10+00:00",
+  "updated_at": "2026-12-19T16:45:34+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2025-12-19T11:54:10+00:00",
+  "cutoff_date": "2025-12-19T16:45:34+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -873,7 +873,7 @@
       "category_ru": "ставки",
       "transport_type": "железнодорожная",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "864a7b1760beab144d5cd94722d88a25",
       "status": "published",
       "static_url": "news/infranews-sergey-ermolaev-operatory-teper-prosto-poluchayu-864a7b.html",
@@ -923,7 +923,7 @@
       "category_ru": "железная дорога",
       "transport_type": "смешанная",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "ce605e1319fda2b141ed4caf3928da01",
       "status": "published",
       "static_url": "news/rzd_partner-200-ce605e.html",
