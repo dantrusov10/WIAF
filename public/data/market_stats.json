@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T19:54:07+00:00",
+  "updated_at": "2026-12-25T00:01:02+00:00",
   "items": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "active_auctions": 43,
       "new_auctions_day": 9,
       "new_auctions_week": 34,
@@ -14,7 +14,7 @@
       "usd_rub": 82.0458,
       "cny_rub": 12.2587,
       "eur_rub": 87.6085,
-      "updated_at": "2026-12-24T19:54:07+00:00"
+      "updated_at": "2026-12-25T00:01:02+00:00"
     }
   ],
   "auctions": [
