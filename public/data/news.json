@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T12:41:04+00:00",
+  "updated_at": "2026-12-26T17:59:54+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2025-12-26T12:41:04+00:00",
+  "cutoff_date": "2025-12-26T17:59:54+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -253,6 +253,31 @@
       "status": "published",
       "static_url": "news/delo-terminal-global-ports-poluchil-blagodarnost-prav-9b8f84.html",
       "canonical_url": "https://wiaf.ru/news/delo-terminal-global-ports-poluchil-blagodarnost-prav-9b8f84.html"
+    },
+    {
+      "id": "news_644328bf99c2",
+      "slug": "logirus-kamaz-predrekaet-rynku-tyazhelyh-gruzovikov-rost-644328",
+      "source": "Logirus",
+      "source_id": "logirus",
+      "source_group": "industry_media",
+      "lang": "ru",
+      "priority": 100,
+      "date": "2026-12-26T00:00:00+00:00",
+      "published_at": "2026-12-26T00:00:00+00:00",
+      "title": "КАМАЗ предрекает рынку тяжелых грузовиков рост, которого почти не будет",
+      "snippet": "Прогноз на 2027 год – 50 тысяч тяжелых грузовиков: КАМАЗ называет это небольшим приростом на фоне двукратного сжатия рынка",
+      "content_preview": "КАМАЗ предрекает рынку тяжелых грузовиков рост, которого почти не будет",
+      "link": "https://logirus.ru/news/transport/kamaz_predrekaet_rynku_tyazhelykh_gruzovikov_rost_kotorogo_pochti_ne_budet.html",
+      "image_url": "",
+      "category": "road",
+      "category_ru": "автологистика",
+      "transport_type": "авто",
+      "region": "RU",
+      "freshness": "fresh",
+      "hash": "644328bf99c2646d57f8585dba3c226e",
+      "status": "published",
+      "static_url": "news/logirus-kamaz-predrekaet-rynku-tyazhelyh-gruzovikov-rost-644328.html",
+      "canonical_url": "https://wiaf.ru/news/logirus-kamaz-predrekaet-rynku-tyazhelyh-gruzovikov-rost-644328.html"
     },
     {
       "id": "news_f8c481170b7f",
@@ -898,7 +923,7 @@
       "category_ru": "железная дорога",
       "transport_type": "смешанная",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "4e5c56762a3e0fdc6057bf4afff72b30",
       "status": "published",
       "static_url": "news/rzd_partner-news-4e5c56.html",
@@ -7478,31 +7503,6 @@
       "status": "published",
       "static_url": "news/logirus-avtostavki-noyabrya-tent-otdyhaet-ref-kipit-8c2425.html",
       "canonical_url": "https://wiaf.ru/news/logirus-avtostavki-noyabrya-tent-otdyhaet-ref-kipit-8c2425.html"
-    },
-    {
-      "id": "news_836f2abf063a",
-      "slug": "logirus-tramvay-bez-voditelya-v-2030-m-gruzovik-bez-kabi-836f2a",
-      "source": "Logirus",
-      "source_id": "logirus",
-      "source_group": "industry_media",
-      "lang": "ru",
-      "priority": 100,
-      "date": "2026-11-30T00:00:00+00:00",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "title": "Трамвай без водителя – в 2030-м. Грузовик без кабины – в 2035-м",
-      "snippet": "Проект НАС ушел в Минэкономразвития в ноябре. Авторы стратегии сами называют барьер: ответственность за ущерб не поделена ни в одном законе",
-      "content_preview": "Трамвай без водителя – в 2030-м. Грузовик без кабины – в 2035-м",
-      "link": "https://logirus.ru/news/transport/tramvay_bez_voditelya_v_2030-m_gruzovik_bez_kabiny_v_2035-m.html",
-      "image_url": "",
-      "category": "road",
-      "category_ru": "автологистика",
-      "transport_type": "авто",
-      "region": "RU",
-      "freshness": "fresh",
-      "hash": "836f2abf063a7cd52fae90a39a60e5d7",
-      "status": "published",
-      "static_url": "news/logirus-tramvay-bez-voditelya-v-2030-m-gruzovik-bez-kabi-836f2a.html",
-      "canonical_url": "https://wiaf.ru/news/logirus-tramvay-bez-voditelya-v-2030-m-gruzovik-bez-kabi-836f2a.html"
     }
   ]
 }
