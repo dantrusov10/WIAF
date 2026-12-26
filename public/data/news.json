@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T05:06:02+00:00",
+  "updated_at": "2026-12-26T12:41:04+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2025-12-26T05:06:02+00:00",
+  "cutoff_date": "2025-12-26T12:41:04+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -923,7 +923,7 @@
       "category_ru": "порты",
       "transport_type": "морская",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "dfb3503b08ae1ac499372a37ff8a9a46",
       "status": "published",
       "static_url": "news/seanews-dannye-za-noyabr-2026-v-portstat-konteynery-dfb350.html",
@@ -948,7 +948,7 @@
       "category_ru": "порты",
       "transport_type": "морская",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "91cc0f36be771036794a25d2f1e00d28",
       "status": "published",
       "static_url": "news/seanews-aktualnaya-statistika-v-servise-portstat-gruzy-91cc0f.html",
