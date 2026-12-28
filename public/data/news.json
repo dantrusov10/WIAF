@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T20:31:36+00:00",
+  "updated_at": "2026-12-28T00:47:14+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2025-12-27T20:31:36+00:00",
+  "cutoff_date": "2025-12-28T00:47:14+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -2348,7 +2348,7 @@
       "category_ru": "ставки",
       "transport_type": "смешанная",
       "region": "RU",
-      "freshness": "recent",
+      "freshness": "archive",
       "hash": "3b2cc6c77f1589f4f754f989a830f9eb",
       "status": "published",
       "static_url": "news/delo-deloindeksy-stoimost-dostavki-konteynerov-iz-kit-3b2cc6.html",
