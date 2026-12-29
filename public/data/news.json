@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T18:48:01+00:00",
+  "updated_at": "2026-12-29T02:17:32+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2025-12-28T18:48:01+00:00",
+  "cutoff_date": "2025-12-29T02:17:32+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -228,6 +228,31 @@
       "status": "published",
       "static_url": "news/delo-transkonteyner-zavershil-ustanovku-novogo-kozlov-246422.html",
       "canonical_url": "https://wiaf.ru/news/delo-transkonteyner-zavershil-ustanovku-novogo-kozlov-246422.html"
+    },
+    {
+      "id": "news_c1489112d1d5",
+      "slug": "logirus-sklady-uhodyat-v-glubinku-regiony-zabirayut-42-b-c14891",
+      "source": "Logirus",
+      "source_id": "logirus",
+      "source_group": "industry_media",
+      "lang": "ru",
+      "priority": 100,
+      "date": "2026-12-29T00:00:00+00:00",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "title": "Склады уходят в глубинку: регионы забирают 42% build-to-suit",
+      "snippet": "Площадь складов под заказчика в регионах вырастет почти в пять раз",
+      "content_preview": "Склады уходят в глубинку: регионы забирают 42% build-to-suit",
+      "link": "https://logirus.ru/news/infrastructure/sklady_ukhodyat_v_glubinku_regiony_zabirayut_42_build-to-suit.html",
+      "image_url": "",
+      "category": "news",
+      "category_ru": "новости",
+      "transport_type": "смешанная",
+      "region": "RU",
+      "freshness": "fresh",
+      "hash": "c1489112d1d5273e4cf8ceb0658b479e",
+      "status": "published",
+      "static_url": "news/logirus-sklady-uhodyat-v-glubinku-regiony-zabirayut-42-b-c14891.html",
+      "canonical_url": "https://wiaf.ru/news/logirus-sklady-uhodyat-v-glubinku-regiony-zabirayut-42-b-c14891.html"
     },
     {
       "id": "news_6a03e0fdccab",
@@ -2223,7 +2248,7 @@
       "category_ru": "новости",
       "transport_type": "смешанная",
       "region": "RU",
-      "freshness": "recent",
+      "freshness": "archive",
       "hash": "13a1a44c39e7df9e4458dd9acf2f115c",
       "status": "published",
       "static_url": "news/logirus-tenevoy-marketpleys-nalogov-set-bumazhnogo-nds-r-13a1a4.html",
@@ -7478,31 +7503,6 @@
       "status": "published",
       "static_url": "news/rzd_partner-ubzhd-otkryla-novoe-lokomotivnoe-depo-na-yuge-mo-7f60af.html",
       "canonical_url": "https://wiaf.ru/news/rzd_partner-ubzhd-otkryla-novoe-lokomotivnoe-depo-na-yuge-mo-7f60af.html"
-    },
-    {
-      "id": "news_430601356c2e",
-      "slug": "logirus-soobschenie-o-bankrotstve-ischezlo-no-isk-na-11--430601",
-      "source": "Logirus",
-      "source_id": "logirus",
-      "source_group": "industry_media",
-      "lang": "ru",
-      "priority": 100,
-      "date": "2026-12-03T00:00:00+00:00",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "title": "Сообщение о банкротстве исчезло, но иск на 11 млн остался: что происходит вокруг «Холодильник.ру»",
-      "snippet": "Требования «Сатурна» составляют менее 1% кредиторской задолженности «Холодильник.ру», которая на конец 2025 года достигла 13,1 млрд руб.",
-      "content_preview": "Сообщение о банкротстве исчезло, но иск на 11 млн остался: что происходит вокруг «Холодильник.ру»",
-      "link": "https://logirus.ru/news/transport/soobshchenie_o_bankrotstve_ischezlo_no_isk_na_11_mln_ostalsya_chto_proiskhodit_vokrug_kholodilnik.html",
-      "image_url": "",
-      "category": "news",
-      "category_ru": "новости",
-      "transport_type": "смешанная",
-      "region": "RU",
-      "freshness": "recent",
-      "hash": "430601356c2ee80999988d13d7e9a645",
-      "status": "published",
-      "static_url": "news/logirus-soobschenie-o-bankrotstve-ischezlo-no-isk-na-11--430601.html",
-      "canonical_url": "https://wiaf.ru/news/logirus-soobschenie-o-bankrotstve-ischezlo-no-isk-na-11--430601.html"
     }
   ]
 }
