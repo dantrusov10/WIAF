@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T02:21:09+00:00",
+  "updated_at": "2026-12-31T10:24:46+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2025-12-31T02:21:09+00:00",
+  "cutoff_date": "2025-12-31T10:24:46+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -1078,6 +1078,31 @@
       "status": "published",
       "static_url": "news/rzd_partner-100-2026-7ca01b.html",
       "canonical_url": "https://wiaf.ru/news/rzd_partner-100-2026-7ca01b.html"
+    },
+    {
+      "id": "news_3572e990a225",
+      "slug": "rzd_partner-2027-3572e9",
+      "source": "РЖД-Партнер",
+      "source_id": "rzd_partner",
+      "source_group": "rail_media",
+      "lang": "ru",
+      "priority": 88,
+      "date": "2026-12-28T12:35:53+00:00",
+      "published_at": "2026-12-28T12:35:53+00:00",
+      "title": "ÐÐ°Ðº ÑÐ°Ð±Ð¾ÑÐ°ÐµÑ Ð¾Ð±ÑÐµÑÑÐ²ÐµÐ½Ð½ÑÐ¹ ÑÑÐ°Ð½ÑÐ¿Ð¾ÑÑ Ð² ÐÐ¾Ð²ÑÐ¹ Ð³Ð¾Ð´-2027?",
+      "snippet": "Ð ÑÑÐ¾Ð»Ð¸ÑÐ°Ñ Ð¾Ð±ÐµÑÐ¿ÐµÑÐ°Ñ ÐºÑÑÐ³Ð»Ð¾ÑÑÑÐ¾ÑÐ½Ð¾Ðµ ÐºÑÑÑÐ¸ÑÐ¾Ð²Ð°Ð½Ð¸Ðµ Ð¾Ð±ÑÐµÑÑÐ²ÐµÐ½Ð½Ð¾Ð³Ð¾ ÑÑÐ°Ð½ÑÐ¿Ð¾ÑÑÐ°. ÐÑÐµ Ð²Ð¸Ð´Ñ ÑÑÐ°Ð½ÑÐ¿Ð¾ÑÑÐ° Ð¿ÑÐ¾Ð´Ð¾Ð»Ð¶Ð°Ñ ÑÐ°Ð±Ð¾ÑÑ Ð¿Ð¾ Ð¾ÑÐ¾Ð±Ð¾Ð¼Ñ Ð³ÑÐ°ÑÐ¸ÐºÑ.",
+      "content_preview": "ÐÐ°Ðº ÑÐ°Ð±Ð¾ÑÐ°ÐµÑ Ð¾Ð±ÑÐµÑÑÐ²ÐµÐ½Ð½ÑÐ¹ ÑÑÐ°Ð½ÑÐ¿Ð¾ÑÑ Ð² ÐÐ¾Ð²ÑÐ¹ Ð³Ð¾Ð´-2027?",
+      "link": "https://www.rzd-partner.ru/logistics/news/kak-rabotaet-obshchestvennyy-transport-v-novyy-god-2027/",
+      "image_url": "",
+      "category": "rail",
+      "category_ru": "железная дорога",
+      "transport_type": "смешанная",
+      "region": "RU",
+      "freshness": "recent",
+      "hash": "3572e990a225f33c552e8100f4d82d61",
+      "status": "published",
+      "static_url": "news/rzd_partner-2027-3572e9.html",
+      "canonical_url": "https://wiaf.ru/news/rzd_partner-2027-3572e9.html"
     },
     {
       "id": "news_8fe6b3564e58",
@@ -7478,31 +7503,6 @@
       "status": "published",
       "static_url": "news/rzd_partner-kitay-zapustil-pervyy-poezd-s-dvuhyarusnoy-perev-574aa8.html",
       "canonical_url": "https://wiaf.ru/news/rzd_partner-kitay-zapustil-pervyy-poezd-s-dvuhyarusnoy-perev-574aa8.html"
-    },
-    {
-      "id": "news_69f9324c8f18",
-      "slug": "rzd_partner-pervye-dva-seriynyh-dvigatelya-pd-8-dlya-sj-100--69f932",
-      "source": "РЖД-Партнер",
-      "source_id": "rzd_partner",
-      "source_group": "rail_media",
-      "lang": "ru",
-      "priority": 88,
-      "date": "2026-12-08T09:38:18+00:00",
-      "published_at": "2026-12-08T09:38:18+00:00",
-      "title": "Первые два серийных двигателя ПД-8 для SJ-100 уже поставлены",
-      "snippet": "Первые два серийных двигателя ПД-8 для самолетов SJ-100 поставлены заказчику. Об этом сообщил глава ОДК «Сатурн» Илья Конюхов в ходе сессии «Родина — это люди. Технологический суверенитет» в национальном центре «Россия».",
-      "content_preview": "Первые два серийных двигателя ПД-8 для SJ-100 уже поставлены",
-      "link": "https://www.rzd-partner.ru/aviation/news/pervye-dva-seriynykh-dvigatelya-pd-8-dlya-sj-100-uzhe-postavleny/",
-      "image_url": "",
-      "category": "rail",
-      "category_ru": "железная дорога",
-      "transport_type": "смешанная",
-      "region": "RU",
-      "freshness": "fresh",
-      "hash": "69f9324c8f18b2b801753a64b529f862",
-      "status": "published",
-      "static_url": "news/rzd_partner-pervye-dva-seriynyh-dvigatelya-pd-8-dlya-sj-100--69f932.html",
-      "canonical_url": "https://wiaf.ru/news/rzd_partner-pervye-dva-seriynyh-dvigatelya-pd-8-dlya-sj-100--69f932.html"
     }
   ]
 }
