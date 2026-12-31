@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T21:56:04+00:00",
+  "updated_at": "2026-12-31T02:21:09+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2025-12-30T21:56:04+00:00",
+  "cutoff_date": "2025-12-31T02:21:09+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -873,7 +873,7 @@
       "category_ru": "автологистика",
       "transport_type": "авто",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "a30112f58d33628dfb5195ceb3780364",
       "status": "published",
       "static_url": "news/logirus-faw-oboshel-volvo-v-yuar-s-perevesom-v-odnu-mash-a30112.html",
@@ -898,7 +898,7 @@
       "category_ru": "ставки",
       "transport_type": "смешанная",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "4cdbac77d55692d40b2446f428150e8f",
       "status": "published",
       "static_url": "news/logirus-zhestkoe-plato-vtb-zalozhil-v-prognoz-god-bez-dv-4cdbac.html",
@@ -923,7 +923,7 @@
       "category_ru": "новости",
       "transport_type": "смешанная",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "0577856f7c8c1b90fae8b9fcac2cbaf8",
       "status": "published",
       "static_url": "news/logirus-ratsiya-bumazhnyy-spravochnik-i-reglament-na-lis-057785.html",
