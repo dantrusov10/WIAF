@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T00:09:21+00:00",
+  "updated_at": "2027-01-01T07:59:59+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2026-01-01T00:09:21+00:00",
+  "cutoff_date": "2026-01-01T07:59:59+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -473,7 +473,7 @@
       "category_ru": "железная дорога",
       "transport_type": "железнодорожная",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "036134f207b873a316183efc2cddcfe6",
       "status": "published",
       "static_url": "news/seanews-s-novym-godom-i-rozhdestvom-hristovym-036134.html",
@@ -548,7 +548,7 @@
       "category_ru": "ставки",
       "transport_type": "смешанная",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "9299462fcd5f9450a2141f1ad9411ab5",
       "status": "published",
       "static_url": "news/seanews-aktualnye-stavki-konteynernyh-liniy-v-servise-fr-929946.html",
