@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T16:33:43+00:00",
+  "updated_at": "2027-01-01T22:39:00+00:00",
   "cache_used": false,
   "retention_days": 365,
-  "cutoff_date": "2026-01-01T16:33:43+00:00",
+  "cutoff_date": "2026-01-01T22:39:00+00:00",
   "items": [
     {
       "id": "news_3098f1ecd205",
@@ -348,7 +348,7 @@
       "category_ru": "ставки",
       "transport_type": "смешанная",
       "region": "RU",
-      "freshness": "fresh",
+      "freshness": "recent",
       "hash": "2bbbe78d445ff30a2db13765bdfbc65b",
       "status": "published",
       "static_url": "news/seanews-obnovlen-servis-freightmarket-2bbbe7.html",
@@ -878,6 +878,31 @@
       "status": "published",
       "static_url": "news/seanews-obschaya-avariya-chemu-nas-nauchil-uhodyaschiy-g-924e9e.html",
       "canonical_url": "https://wiaf.ru/news/seanews-obschaya-avariya-chemu-nas-nauchil-uhodyaschiy-g-924e9e.html"
+    },
+    {
+      "id": "news_d62589804ad6",
+      "slug": "rzd_partner-news-d62589",
+      "source": "РЖД-Партнер",
+      "source_id": "rzd_partner",
+      "source_group": "rail_media",
+      "lang": "ru",
+      "priority": 88,
+      "date": "2026-12-29T07:08:44+00:00",
+      "published_at": "2026-12-29T07:08:44+00:00",
+      "title": "Ð¢ÐÐ ÑÐ°ÑÑÐ¸ÑÑÐµÑ Ð»Ð¸Ð½ÐµÐ¹ÐºÑ Ð²Ð°Ð³Ð¾Ð½Ð¾Ð² Ð² Ð³Ð°Ð±Ð°ÑÐ¸ÑÐµ Ð¢",
+      "snippet": "ÐÐ° Ð¢Ð²ÐµÑÑÐºÐ¾Ð¼ Ð²Ð°Ð³Ð¾Ð½Ð¾ÑÑÑÐ¾Ð¸ÑÐµÐ»ÑÐ½Ð¾Ð¼ Ð·Ð°Ð²Ð¾Ð´Ðµ (Ð¢ÐÐ, Ð²Ñ Ð¾Ð´Ð¸Ñ Ð² Ð¢ÐÐ¥) ÑÐ¾Ð¾Ð±ÑÐ¸Ð»Ð¸, ÑÑÐ¾ Ð½Ð° Ð¿ÑÐµÐ´Ð¿ÑÐ¸ÑÑÐ¸Ð¸ Ð²ÐµÐ´ÑÑÑÑ ÑÐ°Ð±Ð¾ÑÑ Ð¿Ð¾ Ð¸Ð·Ð³Ð¾ÑÐ¾Ð²Ð»ÐµÐ½Ð¸Ñ Ð½Ð¾Ð²Ð¾Ð³Ð¾ Ð¿Ð»Ð°ÑÐºÐ°ÑÑÐ½Ð¾Ð³Ð¾ Ð²Ð°Ð³Ð¾Ð½Ð° Ð¼Ð¾Ð´ÐµÐ»Ð¸ 61-4534 Ð² Ð³Ð°Ð±Ð°ÑÐ¸ÑÐµ Ð¢.",
+      "content_preview": "Ð¢ÐÐ ÑÐ°ÑÑÐ¸ÑÑÐµÑ Ð»Ð¸Ð½ÐµÐ¹ÐºÑ Ð²Ð°Ð³Ð¾Ð½Ð¾Ð² Ð² Ð³Ð°Ð±Ð°ÑÐ¸ÑÐµ Ð¢",
+      "link": "https://www.rzd-partner.ru/zhd-transport/news/tvz-rasshiryaet-lineyku-vagonov-v-gabarite-t-/",
+      "image_url": "",
+      "category": "rail",
+      "category_ru": "железная дорога",
+      "transport_type": "смешанная",
+      "region": "RU",
+      "freshness": "recent",
+      "hash": "d62589804ad6c36f0fbddf2f7156989e",
+      "status": "published",
+      "static_url": "news/rzd_partner-news-d62589.html",
+      "canonical_url": "https://wiaf.ru/news/rzd_partner-news-d62589.html"
     },
     {
       "id": "news_a30112f58d33",
@@ -7478,31 +7503,6 @@
       "status": "published",
       "static_url": "news/rzd_partner-ivolgu-50-dlya-mezhregionalnyh-perevozok-vpervye-b51d00.html",
       "canonical_url": "https://wiaf.ru/news/rzd_partner-ivolgu-50-dlya-mezhregionalnyh-perevozok-vpervye-b51d00.html"
-    },
-    {
-      "id": "news_4386080f19db",
-      "slug": "rzd_partner-operatory-svidetelstvuyut-o-roste-perevozok-soly-438608",
-      "source": "РЖД-Партнер",
-      "source_id": "rzd_partner",
-      "source_group": "rail_media",
-      "lang": "ru",
-      "priority": 88,
-      "date": "2026-12-08T10:33:31+00:00",
-      "published_at": "2026-12-08T10:33:31+00:00",
-      "title": "Операторы свидетельствуют о росте перевозок соляной кислоты в танк-контейнерах",
-      "snippet": "На сети продолжается тренд на контейнеризацию химических грузов.",
-      "content_preview": "Операторы свидетельствуют о росте перевозок соляной кислоты в танк-контейнерах",
-      "link": "https://www.rzd-partner.ru/zhd-transport/news/operatory-svidetelstvuyut-o-roste-perevozok-solyanoy-kisloty-v-tank-konteynerakh/",
-      "image_url": "",
-      "category": "road",
-      "category_ru": "автологистика",
-      "transport_type": "авто",
-      "region": "RU",
-      "freshness": "fresh",
-      "hash": "4386080f19dbe2cacb4ebfe7e96235ca",
-      "status": "published",
-      "static_url": "news/rzd_partner-operatory-svidetelstvuyut-o-roste-perevozok-soly-438608.html",
-      "canonical_url": "https://wiaf.ru/news/rzd_partner-operatory-svidetelstvuyut-o-roste-perevozok-soly-438608.html"
     }
   ]
 }
